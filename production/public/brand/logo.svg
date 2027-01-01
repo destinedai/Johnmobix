@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" role="img" aria-label="JOHNMOBIX TML GADGETS ARENA 07067500343">
+<title>JOHNMOBIX TML GADGETS ARENA — 07067500343</title>
+<g transform="translate(480 168) scale(1.0) translate(-480 -168)">
+  <!-- red swoosh ring -->
+  <ellipse cx="480" cy="172" rx="188" ry="104" fill="none" stroke="#d90429" stroke-width="21" transform="rotate(-7 480 172)"/>
+  <!-- earbuds (left) -->
+  <g fill="#0018c8">
+    <circle cx="386" cy="78" r="12"/><circle cx="414" cy="78" r="12"/>
+    <path d="M368 98 h64 l-7 38 a9 9 0 0 1 -9 7 h-32 a9 9 0 0 1 -9 -7 z"/>
+  </g>
+  <!-- smartphone (centre, tilted, white screen) -->
+  <g transform="rotate(-9 478 105)">
+    <rect x="442" y="38" width="76" height="108" rx="9" fill="#ffffff" stroke="#0018c8" stroke-width="9"/>
+  </g>
+  <!-- plug (right) -->
+  <g fill="#0018c8">
+    <path d="M562 58 h9 v-24 h11 v24 h8 v-24 h11 v24 h9 c10 4 16 14 15 28 l-4 34 a12 12 0 0 1 -12 10 h-34 a12 12 0 0 1 -12 -10 l-4 -34 c-1 -14 3 -24 3 -28 z"/>
+  </g>
+  <!-- JTG lettering -->
+  <text x="340" y="238" font-family="'Arial Black','DejaVu Sans',Arial,sans-serif" font-size="142" font-weight="900" font-style="italic" fill="#0018c8">J</text>
+  <text x="440" y="232" font-family="'Arial Black','DejaVu Sans',Arial,sans-serif" font-size="128" font-weight="900" font-style="italic" fill="#d90429">T</text>
+  <text x="522" y="232" font-family="'Arial Black','DejaVu Sans',Arial,sans-serif" font-size="128" font-weight="900" font-style="italic" fill="#0018c8">G</text>
+  <!-- cable tail from the J with plug tip -->
+  <path d="M372 240 C338 268 296 262 294 236 C293 220 310 210 332 214" fill="none" stroke="#0018c8" stroke-width="10" stroke-linecap="round"/>
+  <path d="M330 202 l26 8 -8 16 -24 -7 z" fill="#0018c8"/>
+  <!-- lightning bolt -->
+  <polygon points="502,232 470,282 494,282 462,326 524,268 498,268 526,232" fill="#0018c8"/>
+</g>
+<text x="480" y="428" text-anchor="middle" textLength="884" lengthAdjust="spacingAndGlyphs" font-family="'Arial Black','DejaVu Sans',Arial,sans-serif" font-size="102" font-weight="900" letter-spacing="1" fill="#0018c8">JOHNMOBIX TML</text>
+<text x="480" y="522" text-anchor="middle" textLength="812" lengthAdjust="spacingAndGlyphs" font-family="Georgia,'Times New Roman','DejaVu Serif',serif" font-size="86" font-weight="700" letter-spacing="6" fill="#d90429">GADGETS ARENA</text>
+<text x="480" y="606" text-anchor="middle" textLength="572" lengthAdjust="spacingAndGlyphs" font-family="'Arial Black','DejaVu Sans',Arial,sans-serif" font-size="80" font-weight="900" letter-spacing="2" fill="#0018c8">07067500343</text>
+</svg>
