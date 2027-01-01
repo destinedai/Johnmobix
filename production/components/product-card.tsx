@@ -5,7 +5,7 @@ import { useStore } from "./store";
 export default function ProductCard({ p }: { p: Product }) {
   const { add, toggleWish, wishlist } = useStore();
   return <article className="card">
-    <div className="thumb" aria-hidden>{p.imageUrl ? <img src={p.imageUrl} alt="" style={{maxHeight:150,borderRadius:12}}/> : "📱"}</div>
+    <div className="thumb">{p.imageUrl ? <img src={p.imageUrl} alt={p.name.replace("SAMPLE — ","")} loading="lazy" referrerPolicy="no-referrer" onError={(e)=>{e.currentTarget.src="/brand/logo-emblem.svg"}}/> : <img src="/brand/logo-emblem.svg" alt=""/>}</div>
     <span className="badge">SAMPLE</span><span className="badge cond">{p.condition}</span>
     <h3 style={{margin:"10px 0 4px"}}><Link href={`/product/${p.slug}`}>{p.name}</Link></h3>
     <p className="muted">{p.storage} · {p.availability} on WhatsApp before payment</p>

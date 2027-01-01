@@ -14,7 +14,7 @@ nav.main{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;font-weight:600;mar
 .chips{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}.chip{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;background:#fff}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px;margin:22px 0 48px}
 .card{border:1px solid var(--line);border-radius:18px;padding:18px;background:#fff}
-.card .thumb{height:150px;border-radius:12px;background:linear-gradient(135deg,#eef4ff,#f8fafc);display:grid;place-items:center;font-size:44px;margin-bottom:14px}
+.card .thumb{height:190px;border-radius:12px;background:#fff;display:grid;place-items:center;margin-bottom:14px;overflow:hidden}.card .thumb img{width:100%;height:100%;object-fit:contain;display:block}
 .badge{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.06em;padding:4px 8px;border-radius:999px;background:#fff4e5;color:#93370d;margin-right:6px}
 .badge.cond{background:#eef4ff;color:#1849a9}.price{font-size:20px;font-weight:900;margin:8px 0}
 .muted{color:var(--muted);font-size:14px;line-height:1.55}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}

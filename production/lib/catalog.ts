@@ -12,8 +12,24 @@ export interface Product { id:string; slug:string; name:string; category:string;
   availability:"Confirm availability"; }
 // SAMPLE listings only. Market-guide prices — confirm final price & availability on
 // WhatsApp before payment. No invented stock, ratings, reviews or discounts.
+const IMAGES: Record<string,string> = {
+  "sample-iphone-13": "https://fdn2.gsmarena.com/vv/bigpic/apple-iphone-13.jpg",
+  "sample-iphone-12": "https://fdn2.gsmarena.com/vv/bigpic/apple-iphone-12.jpg",
+  "sample-iphone-11": "https://fdn2.gsmarena.com/vv/bigpic/apple-iphone-11.jpg",
+  "sample-samsung-s23": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s23-5g.jpg",
+  "sample-samsung-a55": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a55.jpg",
+  "sample-pixel-8": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-8.jpg",
+  "sample-tecno-spark": "https://fdn2.gsmarena.com/vv/bigpic/tecno-spark-20-pro.jpg",
+  "sample-infinix-note": "https://simplybuy.pl/cdn/shop/files/15522_NOTE-40-gold-6-1600px.png?v=1713426116",
+  "sample-xiaomi-redmi": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-13-4g.jpg",
+  "sample-ipad-10": "https://cdn.salla.sa/ZqmQB/23b443ea-9ec3-43f1-8b01-ddccd31da959-1000x1000-mMBxJuz5Y85kE2ek43eTyTxKtqvkqW9c2XTLgFkU.png",
+  "sample-laptop-hp": "https://optimus.com.hr/cms/wp-content/uploads/2026/10/hp840g8_1-5.jpg",
+  "sample-watch": "https://www.zruidesign.com/uploadfile/image/20210221/1613903225108990.jpg",
+  "sample-earbuds": "https://www.iclarified.com/images/news/56722/56722/56722-1280.jpg",
+  "sample-accessory": "https://cdn.prod.website-files.com/6755f4cd350c35bf72fb370b/67c3789628794a3ca7e17553_usb%20c%20charging%20cable%20(1)%201-p-500.png"
+};
 const p=(id:string,name:string,category:string,condition:Condition,storage:string,priceNgn:number,description:string):Product=>({
-  id,slug:id,name:`SAMPLE — ${name}`,category,condition,storage,priceNgn,description,isSample:true,availability:"Confirm availability"});
+  id,slug:id,name:`SAMPLE — ${name}`,category,condition,storage,priceNgn,description,imageUrl:IMAGES[id],isSample:true,availability:"Confirm availability"});
 export const SAMPLE_PRODUCTS: Product[] = [
   p("sample-iphone-13","iPhone 13","iphone","UK Grade A","128GB",520000,"UK Grade A example. Battery health and exact unit confirmed before payment."),
   p("sample-iphone-12","iPhone 12","iphone","UK Grade B","128GB",380000,"UK Grade B example — light cosmetic marks may be present; photos sent on WhatsApp."),
