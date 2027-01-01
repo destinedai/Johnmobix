@@ -1,10 +1,7 @@
-<p align="center"><img src=".github/assets/banner.svg" alt="JOHNMOBIX TML" width="100%"></p>
+<p align="center"><a href="https://wa.me/2348168271590"><img src=".github/assets/banner.svg" alt="JOHNMOBIX TML" width="100%"></a></p>
+
+<p align="center"><img src=".github/assets/logo.svg" alt="JOHNMOBIX TML animated logo" width="160"></p>
 
 <p align="center"><b>Phones • UK Used • Laptops • Tablets • Smartwatches • Accessories</b></p>
-<p align="center">Premium gadget marketplace — black, white & electric blue.</p>
 
-<p align="center">
-<img alt="Mobile first" src="https://img.shields.io/badge/Mobile--first-Responsive-0077ff">
-<img alt="Nigeria" src="https://img.shields.io/badge/Prices-NGN-05070d">
-<img alt="WhatsApp" src="https://img.shields.io/badge/Order-WhatsApp-25D366">
-</p>
+<p align="center"><a href="https://wa.me/2348168271590"><img alt="WhatsApp +234 816 827 1590" src="https://img.shields.io/badge/WhatsApp-%2B234%20816%20827%201590-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"></a></p>
