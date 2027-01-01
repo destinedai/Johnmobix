@@ -11,3 +11,9 @@
 - Code: keep this folder in a private Git repo; tag releases. `.env` values are
   NOT in git — keep a sealed copy of production secrets with the owner (password manager).
 - Recovery order: new host → set env vars → restore DB → restore uploads → deploy → smoke-test checkout + admin login.
+
+- App-level logical backup (no pg_dump needed):
+  `DATABASE_URL=... npm run db:backup` → JSON file;
+  restore into a migrated DB: `DATABASE_URL=... npm run db:restore -- <file>`.
+  Tested 2027-01-01: backup restored into a fresh database, order row identical.
+  Keep backup files private — they contain customer data and password hashes.

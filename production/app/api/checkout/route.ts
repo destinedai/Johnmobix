@@ -4,19 +4,24 @@ import { checkoutSchema, parseError } from "@/lib/validation";
 import { rateLimit } from "@/lib/rate-limit";
 import { DELIVERY, SAMPLE_PRODUCTS, waLink } from "@/lib/catalog";
 import { newOrderCode } from "@/lib/orders";
+import { getSettings } from "@/lib/settings";
 export async function POST(req: Request) {
   const limited = rateLimit(req, "checkout", 20); if (limited) return limited;
   try {
     const data = checkoutSchema.parse(await req.json());
-    const delivery = DELIVERY.find(d => d.id === data.deliveryId)!;
+    const baseDelivery = DELIVERY.find(d => d.id === data.deliveryId)!;
     const db = getDb();
+    const settings = await getSettings(db);
+    const delivery = { ...baseDelivery, feeNgn: settings.deliveryFees[data.deliveryId] ?? baseDelivery.feeNgn };
     // Resolve prices SERVER-side — never trust client-sent prices.
     let lines: { id: string | null; name: string; priceNgn: number; qty: number }[] = [];
     if (db) {
       for (const item of data.items) {
         const { rows } = await db.query(
-          "SELECT id,name,price_ngn FROM products WHERE (id::text=$1 OR slug=$1) AND is_active", [item.productId]);
+          "SELECT id,name,price_ngn,stock FROM products WHERE (id::text=$1 OR slug=$1) AND is_active", [item.productId]);
         if (!rows[0]) return Response.json({ error: "An item is no longer available — confirm on WhatsApp." }, { status: 400 });
+        if (rows[0].stock !== null && rows[0].stock < item.qty)
+          return Response.json({ error: `Only ${rows[0].stock} left of ${rows[0].name} — confirm on WhatsApp.` }, { status: 409 });
         lines.push({ id: rows[0].id, name: rows[0].name, priceNgn: Number(rows[0].price_ngn), qty: item.qty });
       }
     } else {
@@ -51,14 +56,15 @@ export async function POST(req: Request) {
          VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12) RETURNING id,code,status,total_ngn`,
         [code, user?.id ?? null, data.name, data.phone, data.email || "", data.deliveryId,
          delivery.feeNgn, data.address, subtotal, total, data.paymentMethod, status]);
-      for (const l of lines)
+      for (const l of lines) {
+        if (l.id) await client.query(
+          "UPDATE products SET stock=stock-$1,updated_at=now() WHERE id=$2 AND stock IS NOT NULL AND stock>=$1",
+          [l.qty, l.id]);
         await client.query(`INSERT INTO order_items (order_id,product_id,product_name,unit_price_ngn,qty)
           VALUES ($1,$2,$3,$4,$5)`, [rows[0].id, l.id, l.name, l.priceNgn, l.qty]);
+      }
       await client.query("COMMIT");
-      const bank = process.env.BANK_ACCOUNT_NUMBER
-        ? { bankName: process.env.BANK_NAME, accountName: process.env.BANK_ACCOUNT_NAME,
-            accountNumber: process.env.BANK_ACCOUNT_NUMBER }
-        : null;
+      const bank = settings.bank;
       return Response.json({ saved: true, code, status, totalNgn: total, bank,
         note: bank ? "Transfer, then send your receipt on WhatsApp. Order is marked paid only after the store verifies it."
                    : "Confirm bank details on WhatsApp before transferring. Never transfer to an account sent by an unknown number." },

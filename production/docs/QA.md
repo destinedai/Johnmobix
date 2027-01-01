@@ -15,3 +15,11 @@ Manual before go-live (real phone + desktop):
 - [ ] No fake reviews/ratings/discounts/stock anywhere; prices say market-guide
 - [ ] Security headers present (curl -I); rate limit trips after repeated login attempts
 - [ ] Restore-from-backup drill on a scratch database
+
+## E2E run 2027-01-01 (local PostgreSQL 19)
+37/37 PASS — auth, RBAC 401/403, product/category CRUD + grades + stock,
+upload validation, business settings, checkout pending_verification +
+server repricing + settings delivery fee + stock decrement + out-of-stock 409,
+admin paid/dispatched, phone-gated tracking, webhook 501, homepage.
+Persistence after app restart ✅. Backup→fresh-DB restore ✅ (order verified).
+Full detail: docs/FINAL_REPORT.md.

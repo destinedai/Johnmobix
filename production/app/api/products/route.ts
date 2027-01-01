@@ -9,7 +9,7 @@ export async function GET(req: Request) {
   if (db) {
     const { rows } = await db.query(
       `SELECT id, slug, name, category, condition, storage, price_ngn AS "priceNgn",
-              description, image_url AS "imageUrl", is_sample AS "isSample"
+              description, image_url AS "imageUrl", is_sample AS "isSample", stock
        FROM products WHERE is_active AND ($1='' OR category=$1)
          AND ($2='' OR lower(name) LIKE '%'||$2||'%') ORDER BY created_at DESC LIMIT 200`,
       [category, q]);
