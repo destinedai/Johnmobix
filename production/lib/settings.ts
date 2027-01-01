@@ -5,7 +5,7 @@ export interface BusinessSettings {
   bank: { bankName: string; accountName: string; accountNumber: string } | null;
 }
 export const DEFAULT_SETTINGS: BusinessSettings = {
-  whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "2348168271590",
+  whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "2347067500343",
   businessAddress: "Eke Awka, Amawbia, Anambra State",
   openingHours: "Mon–Sat 6am–6pm, Sunday closed",
   deliveryFees: { pickup: 0, awka: 2000, anambra: 3500, nationwide: 5000 },

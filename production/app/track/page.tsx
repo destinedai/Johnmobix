@@ -8,7 +8,7 @@ export default function Track() {
     const res = await fetch(`/api/orders/track?code=${encodeURIComponent(String(f.get("code")))}&phone=${encodeURIComponent(String(f.get("phone")))}`);
     const data = await res.json().catch(() => ({}));
     setOut(res.ok ? `Order ${data.order.code}: ${data.order.status.replaceAll("_", " ")} · ₦${Number(data.order.totalNgn).toLocaleString("en-NG")}`
-                  : (data.error || "Could not track that order. For help, WhatsApp +234 816 827 1590."));
+                  : (data.error || "Could not track that order. For help, WhatsApp 07067500343."));
   }
   return <section className="block"><div className="wrap"><h2>Track your order</h2>
     <form className="form" onSubmit={submit}>

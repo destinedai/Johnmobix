@@ -6,7 +6,7 @@ Vercel, a small VPS, Railway/Render/Fly, etc. Database is plain Postgres via
 in the code (no Supabase client SDK; SQL migrations included).
 
 **Store facts baked in:** Eke Awka, Amawbia, Anambra · Mon–Sat 6am–6pm, Sunday
-closed · WhatsApp +234 816 827 1590 · Delivery: pickup free, Awka ₦2,000,
+closed · WhatsApp 07067500343 · Delivery: pickup free, Awka ₦2,000,
 Anambra ₦3,500, nationwide ₦5,000 · No cash refund after payment.
 Categories: iPhone, Samsung, Pixel, Tecno, Infinix, Xiaomi, tablets, laptops,
 smartwatches, earbuds, accessories. Conditions: Brand New vs UK Grade A/B/C.

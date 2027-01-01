@@ -5,7 +5,7 @@ export default function Policies() {
     <p className="muted">Payment is confirmed only after the store verifies your transfer or cash.
     <b> There is no cash refund after payment.</b> Where a covered fault is confirmed, the remedy is
     repair, exchange or store credit. Inspect your device before completing payment, and always
-    confirm the account name on WhatsApp (+234 816 827 1590) before transferring. Never share your
+    confirm the account name on WhatsApp (07067500343) before transferring. Never share your
     bank PIN, password or OTP — JOHNMOBIX TML will never ask for them.</p>
     <h3>Condition grades</h3>
     <p className="muted">Brand New = sealed. UK Grade A = near-mint. UK Grade B = light cosmetic marks.

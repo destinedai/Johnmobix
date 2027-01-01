@@ -10,7 +10,7 @@ Manual before go-live (real phone + desktop):
 - [ ] Auth: register/login/logout; wrong password generic error; session cookie httpOnly
 - [ ] Upload: non-image/oversize/fake-extension rejected; valid JPG/PNG/WebP accepted (admin only)
 - [ ] Webhook: bad signature 401; unconfigured gateway 501; valid signed event recorded once (idempotent)
-- [ ] WhatsApp links open +234 816 827 1590 with prefilled text; tel: link dials
+- [ ] WhatsApp links open 07067500343 with prefilled text; tel: link dials
 - [ ] Policies page: no-refund, grades, delivery, hours (Mon–Sat 6–6, Sun closed) correct
 - [ ] No fake reviews/ratings/discounts/stock anywhere; prices say market-guide
 - [ ] Security headers present (curl -I); rate limit trips after repeated login attempts

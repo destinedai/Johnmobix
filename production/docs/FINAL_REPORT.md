@@ -11,7 +11,7 @@ modified or deleted. PR #6 stays draft.
 ## Completed this round
 - Migration `003_settings_stock.sql`: `products.stock` (NULL = confirm
   availability, never an invented count) + `business_settings` table seeded
-  with known facts only (WhatsApp +234 816 827 1590, Eke Awka Amawbia,
+  with known facts only (WhatsApp 07067500343, Eke Awka Amawbia,
   Mon–Sat 6am–6pm Sun closed, delivery 0/₦2,000/₦3,500/₦5,000, warranty text).
   Bank fields empty until owner enters them.
 - Admin APIs (server-side role check on every route): product
@@ -59,7 +59,7 @@ Provider: **Supabase Postgres** (plain Postgres via DATABASE_URL; Neon/VPS also 
 3. In Vercel project `johnmobix-tml-production-preview` (later the production
    project) → Settings → Environment Variables, add for Production+Preview:
    `DATABASE_URL`, `AUTH_SECRET` (32+ random chars, generate in password
-   manager), `ADMIN_EMAILS` (owner email), `NEXT_PUBLIC_WHATSAPP_NUMBER=2348168271590`,
+   manager), `ADMIN_EMAILS` (owner email), `NEXT_PUBLIC_WHATSAPP_NUMBER=2347067500343`,
    `NEXT_PUBLIC_SITE_URL=https://johnmobix-tml.vercel.app`.
    Leave `BANK_*`/`PAYMENT_*` blank — bank is entered in Admin → Business
    settings; gateway keys only after contracting Paystack/Flutterwave.

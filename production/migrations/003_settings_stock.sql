@@ -6,7 +6,7 @@ CREATE TABLE IF NOT EXISTS business_settings (
   updated_at timestamptz NOT NULL DEFAULT now());
 -- Known facts only. Bank fields stay EMPTY until the owner supplies/verifies them in Admin.
 INSERT INTO business_settings (key, value) VALUES
-  ('whatsapp_number','2348168271590'),
+  ('whatsapp_number','2347067500343'),
   ('business_address','Eke Awka, Amawbia, Anambra State'),
   ('opening_hours','Mon–Sat 6am–6pm, Sunday closed'),
   ('delivery_pickup_ngn','0'),('delivery_awka_ngn','2000'),

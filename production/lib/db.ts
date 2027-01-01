@@ -8,4 +8,4 @@ export function getDb(): Pool | null {
   return pool;
 }
 export const dbUnavailable = () => Response.json(
-  { error: "Database not configured yet. Please order on WhatsApp +234 816 827 1590." }, { status: 503 });
+  { error: "Database not configured yet. Please order on WhatsApp 07067500343." }, { status: 503 });

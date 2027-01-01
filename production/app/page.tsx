@@ -4,6 +4,9 @@ import ProductCard from "@/components/product-card";
 export default function Home() {
   return <>
     <section className="hero"><div className="wrap">
+      <picture><source media="(max-width:640px)" srcSet="/brand/logo-mobile.svg" type="image/svg+xml" />
+      <source srcSet="/brand/logo.svg" type="image/svg+xml" />
+      <img className="hero-logo" src="/brand/logo.svg" alt="JOHNMOBIX TML GADGETS ARENA — 07067500343" width={420} height={281} /></picture>
       <h1>UK used &amp; brand new phones, honestly graded.</h1>
       <p>iPhone, Samsung, Pixel, Tecno, Infinix, Xiaomi, tablets, laptops, smartwatches,
       earbuds and accessories — from our office at Eke Awka, Amawbia. UK Grade A/B/C is

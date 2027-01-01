@@ -1,4 +1,4 @@
-export const WHATSAPP = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "2348168271590";
+export const WHATSAPP = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "2347067500343";
 export const waLink = (text: string) => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`;
 export const CATEGORIES = [
   ["iphone","iPhone"],["samsung","Samsung"],["pixel","Google Pixel"],["tecno","Tecno"],
